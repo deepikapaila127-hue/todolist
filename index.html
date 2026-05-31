@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Taskflow</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-jQGm3XQm2bQqkQYc1n4b+W4s6Q2wF1kYc2e0+f1Kz1kFJZQe2hF1k2a3b4c5d6e7f8g9h0i1j2k3l4m5n6o7p8==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <h1>Taskflow</h1>
+      <button id="darkToggle" aria-label="Toggle theme"><i id="themeIcon" class="fa-solid fa-moon"></i></button>
+    </header>
+
+    <section class="card-body">
+      <div class="input-row">
+        <input id="taskInput" placeholder="Add a new task..." aria-label="New task" />
+        <button id="addBtn" aria-label="Add task">Add</button>
+      </div>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+      <div id="emptyState" class="empty-state">No tasks — add one above.</div>
+    </section>
+
+    <footer id="cardFooter" class="card-footer">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <div class="counts">
+        <span id="pendingCount">0</span> pending • <span id="completedCount">0 completed</span>
+      </div>
+
+      <div class="actions">
+        <button id="clearCompleted">Clear completed</button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
